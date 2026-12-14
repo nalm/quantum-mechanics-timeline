@@ -1,3 +1,4 @@
+import Script from "next/script";
 import type { Metadata } from "next";
 import { IBM_Plex_Mono } from "next/font/google";
 import "./globals.css";
@@ -54,7 +55,7 @@ export default function RootLayout({
           precedence="default"
         />
         {children}
-      </body>
+      <Script src="/public-project-analytics.js" strategy="lazyOnload" /></body>
     </html>
   );
 }
