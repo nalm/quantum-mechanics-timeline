@@ -11,9 +11,6 @@ const mono = IBM_Plex_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "양자역학 125년 타임라인 — 인물, 개념, 그리고 연쇄",
-  description:
-    "1900년 플랑크의 에너지 양자화부터 2025년 거시적 양자 터널링의 공학화까지. 양자역학 125년사를 8개 분야의 인터랙티브 타임라인로 정리 — 인물·개념의 심층 설명과 검색.",
   keywords: [
     "양자역학",
     "물리학 역사",
@@ -31,12 +28,25 @@ export const metadata: Metadata = {
     "타임라인",
   ],
   authors: [{ name: "nalm" }],
+  title: "양자역학 125년 타임라인",
+  description: "1900년 플랑크의 에너지 양자화부터 2025년까지 양자역학의 125년 역사를 여덟 분야로 정리했습니다. 인물과 개념을 검색하고 주요 발견이 이어지는 흐름을 살펴보세요.",
+  alternates: {
+    canonical: "https://quantum-mechanics-timeline.vercel.app/",
+  },
   openGraph: {
-    title: "양자역학 125년 타임라인",
-    description:
-      "8개 분야로 따라가는 양자역학 125년 — 인물·개념의 심층 설명과 실시간 검색.",
     type: "website",
     locale: "ko_KR",
+    siteName: "nalm",
+    url: "https://quantum-mechanics-timeline.vercel.app/",
+    title: "양자역학 125년 타임라인",
+    description: "1900년 플랑크의 에너지 양자화부터 2025년까지 양자역학의 125년 역사를 여덟 분야로 정리했습니다. 인물과 개념을 검색하고 주요 발견이 이어지는 흐름을 살펴보세요.",
+    images: [{"url": "https://www.nalm.info/assets/work-og/quantum-timeline.png", "alt": "양자역학 125년 타임라인"}],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "양자역학 125년 타임라인",
+    description: "1900년 플랑크의 에너지 양자화부터 2025년까지 양자역학의 125년 역사를 여덟 분야로 정리했습니다. 인물과 개념을 검색하고 주요 발견이 이어지는 흐름을 살펴보세요.",
+    images: ["https://www.nalm.info/assets/work-og/quantum-timeline.png"],
   },
 };
 

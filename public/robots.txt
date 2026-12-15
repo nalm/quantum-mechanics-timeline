@@ -1,0 +1,5 @@
+User-agent: *
+Disallow: /api/
+Allow: /
+
+Sitemap: https://quantum-mechanics-timeline.vercel.app/sitemap.xml
